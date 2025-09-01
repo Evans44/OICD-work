@@ -2,7 +2,7 @@ stages:
   - init
   - plan
   - apply
-  - smoke-test   # Added stage for S3 bucket creation .
+  - smoke-test   # Added stage for S3 bucket creation ..
   - destroy
 
 variables:
